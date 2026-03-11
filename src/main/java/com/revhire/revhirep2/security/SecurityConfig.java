@@ -44,7 +44,7 @@ public class SecurityConfig {
 
             .formLogin(form -> form
                     .loginPage("/login")
-                    .successHandler(successHandler)   // ✅ USE COMPONENT
+                    .successHandler(successHandler)   //  USE COMPONENT
                     .permitAll()
             )
 
@@ -60,7 +60,7 @@ public class SecurityConfig {
         return http.build();
     }
 
-    // ✅ KEEP password encoder here (safe)
+    //  KEEP password encoder here (safe)
     @Bean
     public PasswordEncoder passwordEncoder() {
         return new BCryptPasswordEncoder();
